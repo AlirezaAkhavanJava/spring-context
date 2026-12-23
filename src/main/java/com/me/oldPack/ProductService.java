@@ -1,4 +1,4 @@
-package com.me;
+package com.me.oldPack;
 
 import lombok.Getter;
 import org.springframework.beans.factory.annotation.Value;

@@ -1,4 +1,4 @@
-package com.me;
+package com.me.oldPack;
 
 import lombok.NonNull;
 import org.springframework.data.jpa.repository.JpaRepository;
